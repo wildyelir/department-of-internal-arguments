@@ -50,6 +50,7 @@ PACK_NAMES = (
     "front-door",
     "aws",
     "digitalocean",
+    "convex",
     "review-protocol",
     "implementer-self-check",
     "threat-detection",
